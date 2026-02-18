@@ -1,1 +1,42 @@
-/* Your CSS goes here! */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f7fb;
+    margin: 0;
+}
+
+nav {
+    background-color: #e3f2fd;
+    border-bottom: 2px solid #90caf9;
+}
+
+h1 {
+    color: #1a237e;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+h2 {
+    color: #0d47a1;
+    margin-top: 20px;
+}
+
+p {
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+table {
+    background-color: white;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+th {
+    background-color: #1976d2;
+    color: white;
+}
+
+a:hover {
+    color: #0d47a1;
+    font-weight: bold;
+}
